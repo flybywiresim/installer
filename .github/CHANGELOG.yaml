@@ -14,6 +14,9 @@ releases:
       - title: Add advanced settings (e.g. disable hardware acceleration)
         categories: [Core]
         authors: [FoxtrotSierra]
+      - title: Allow to skip finding the community folder when the simulator is no longer installed.
+        categories: [Logic]
+        authors: [FoxtrotSierra]
   - name: 3.7.2
     changes:
       - title: Fetch addon versions asynchronously
